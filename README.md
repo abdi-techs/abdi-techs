@@ -22,3 +22,5 @@ build complete, secure products end to end.
 **Security:** HTTPS, TLS, CORS, bcrypt, JWT Auth.
 
 **Tools:** Git, GitHub, Vite, Figma, Claude Code
+
+
