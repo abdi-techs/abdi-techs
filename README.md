@@ -4,13 +4,10 @@
 
 ## About Me
 
-My Network Security degree gave me the fundamentals: how systems connect,
-how they break, and how to protect them. But I wanted to *build* on top of that
-foundation, not just defend it.
-
-That pulled me into frontend development, and then into the backend. Now I'm
-working toward full control of the stack, from the interface users see to the
-APIs and databases behind it, so I can build complete, secure products end to end.
+My Network Security degree taught me how systems connect, break, and stay protected,
+but I wanted to *build* on that foundation, not just defend it. That led me to
+frontend, then backend. Now I'm working toward full control of the stack so I can
+build complete, secure products end to end.
 
 ## Tech Stack
 
@@ -18,8 +15,10 @@ APIs and databases behind it, so I can build complete, secure products end to en
 
 **Frontend:** React, Next.js, Tailwind CSS.
 
-**Backend:** Node.js, Express, JWT Auth.
+**Backend:** Node.js, Express, REST APIs, 
 
 **Database:** PostgreSQL, Supabase.
 
 **Tools:** Git, GitHub, Vite, Figma.
+
+**Security:** HTTPS, TLS, CORS, bcrypt, JWT Auth.
