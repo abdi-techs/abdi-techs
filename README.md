@@ -19,6 +19,6 @@ build complete, secure products end to end.
 
 **Database:** PostgreSQL, Supabase.
 
-**Tools:** Git, GitHub, Vite, Figma.
-
 **Security:** HTTPS, TLS, CORS, bcrypt, JWT Auth.
+
+**Tools:** Git, GitHub, Vite, Figma, Claude Code
