@@ -12,7 +12,7 @@ That pulled me into frontend development, and then into the backend. Now I'm
 working toward full control of the stack, from the interface users see to the
 APIs and databases behind it, so I can build complete, secure products end to end.
 
-## 🛠 Tech Stack
+## Tech Stack
 
 **Languages:** HTML, CSS, JavaScript, TypeScript, SQL.
 
