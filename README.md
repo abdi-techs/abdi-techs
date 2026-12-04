@@ -14,8 +14,12 @@ APIs and databases behind it, so I can build complete, secure products end to en
 
 ## 🛠 Tech Stack
 
-**Languages:** HTML, CSS, JavaScript, TypeScript, SQL
-**Frontend:** React, Next.js, Tailwind CSS
-**Backend:** Node.js, Express, JWT Auth
-**Database:** PostgreSQL, Supabase
-**Tools:** Git, GitHub, Vite, Figma
+**Languages:** HTML, CSS, JavaScript, TypeScript, SQL.
+
+**Frontend:** React, Next.js, Tailwind CSS.
+
+**Backend:** Node.js, Express, JWT Auth.
+
+**Database:** PostgreSQL, Supabase.
+
+**Tools:** Git, GitHub, Vite, Figma.
