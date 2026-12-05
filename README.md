@@ -1,4 +1,3 @@
-# Hi, I'm Abdi 👋
 
 - 🎓 **Foundation:** Computer Networks & Security degree: how systems connect, break, and stay protected
 - 💡 **The shift:** I wanted to build on that foundation, not just defend it
